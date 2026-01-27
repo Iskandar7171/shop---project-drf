@@ -42,6 +42,8 @@ INSTALLED_APPS = [
     'shop',
     'dars1',
     'uyvazifa',
+    'magazin',
+    'myapp',
     'rest_framework',
     'rest_framework_simplejwt'
 ]

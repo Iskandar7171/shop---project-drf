@@ -29,6 +29,7 @@ urlpatterns = [
     path('school/',include('dars1.urls')),
     path('auth/login/', TokenObtainPairView.as_view(), name='login-uchun'),
     path('auth/refresh/', TokenRefreshView.as_view(), name='refresh-uchun'),
-    path('test/test-view/',TestApiView.as_view())
-    
+    path('test/test-view/',TestApiView.as_view()),
+    path('magazin/',include("magazin.urls")),
+    path('cola/',include("myapp.urls"))
 ]
